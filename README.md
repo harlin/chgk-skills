@@ -5,7 +5,7 @@ Claude Code skills for editors and authors of «Что? Где? Когда?» (s
 | Skill | Status | What it does |
 |---|---|---|
 | `chgk-assess` | draft | Editorial review of a question or packet: dual answers, repeats, logic, facts, wording, verdict and concrete edits |
-| `chgk-format` | planned | Formatting: answer, зачёт/незачёт, комментарий, sources, author (draft material in `plugins/chgk-editor/skills/chgk-format/references/format.md`) |
+| `chgk-format` | draft | Formatting into 4s (chgksuite): markup, grammar, «ёлочки», stress marks, transcriptions of foreign words, source link check, complete comment and зачёт |
 | `chgk-test` | planned | Blind testing with separate "team" agents that never see the answer |
 | `chgk-improve` | draft | Work-in-progress question: finds what the question is for, separates blockers from weaknesses, offers 4–6 improvement options with full text, cost and risks |
 | `chgk-candle` | draft | Repeat (свечка) check on gotquestions.online: key queries approved by the author, polite search (1 request/min), verdict on each predecessor |

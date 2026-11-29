@@ -6,7 +6,7 @@
 
 Термины — в `glossary.md`.
 
-Оформление (формат, ответ, зачёт, незачёт, комментарий) вынесено в будущий скилл `chgk-format` (`../chgk-format/references/format.md`).
+Оформление (формат, ответ, зачёт, незачёт, комментарий) вынесено в скилл `chgk-format` (`../chgk-format/references/format.md`).
 
 ---
 
